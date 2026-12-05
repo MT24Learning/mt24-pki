@@ -37,7 +37,7 @@ The same values are in [`FINGERPRINTS.txt`](FINGERPRINTS.txt). The root fingerpr
   ```
   certutil -dump MT24-Root-CA.crt
   ```
-  Compare the line `Cert Hash(sha256)` with the root fingerprint above.
+  Near the end of the output, compare the line `Cert Hash(sha256)` with the root fingerprint above (not the `Key Id Hash` lines just before it).
 - macOS / Linux:
   ```
   openssl x509 -in MT24-Root-CA.crt -noout -fingerprint -sha256
