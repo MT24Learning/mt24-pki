@@ -1,16 +1,17 @@
 # MT24 PKI — Digital Signature Verification
 
-This repository lets anyone check that a PDF signed by **Mohammed Tahri** or by **MT24Learning** is authentic and has not been changed since it was signed.
+This repository lets anyone check that a PDF signed by **Mohammed Tahri**, **MT24Learning** or **MT24 Elenkosmos** is authentic and has not been changed since it was signed.
 
-Both signatures are issued by one root certificate, the **MT24 Root CA**. Each signed PDF carries its signer's certificate; you only need to trust the root once.
+All three signatures are issued by one root certificate, the **MT24 Root CA**. Each signed PDF carries its signer's certificate; you only need to trust the root once.
 
 ## Certificates
 
 | Certificate | Used for | Key | Valid | File |
 |---|---|---|---|---|
-| **MT24 Root CA** | Issues the two certificates below. Never signs documents. | RSA 4096 | 2026-11-23 → 2046-11-18 | [`MT24-Root-CA.crt`](MT24-Root-CA.crt) |
+| **MT24 Root CA** | Issues the three certificates below. Never signs documents. | RSA 4096 | 2026-11-23 → 2046-11-18 | [`MT24-Root-CA.crt`](MT24-Root-CA.crt) |
 | **Mohammed Tahri** | Personal and research documents | RSA 3072 | 2026-11-23 → 2031-11-22 | [`Mohammed-Tahri-2026.crt`](Mohammed-Tahri-2026.crt) |
 | **MT24Learning** | Certificates and documents issued by MT24Learning | RSA 3072 | 2026-11-23 → 2031-11-22 | [`MT24Learning-2026.crt`](MT24Learning-2026.crt) |
+| **MT24 Elenkosmos** | Documents issued in the name of MT24 as a whole | RSA 3072 | 2026-12-26 → 2031-12-25 | [`MT24-Elenkosmos-2026.crt`](MT24-Elenkosmos-2026.crt) |
 
 ## SHA-256 fingerprints
 
@@ -25,6 +26,9 @@ Mohammed Tahri
 
 MT24Learning
 E5:A2:EC:07:98:DF:5C:7F:9A:7B:12:D7:AB:A8:AA:E1:FD:2D:26:74:5E:EA:0F:8E:0B:ED:1B:4E:87:40:E9:11
+
+MT24 Elenkosmos
+0F:5D:83:C4:2A:3A:4C:3D:29:E1:3A:81:D6:9C:50:AD:5B:3C:02:EB:52:A1:3F:48:DB:58:BA:AC:CB:01:73:16
 ```
 
 The same values are in [`FINGERPRINTS.txt`](FINGERPRINTS.txt). The root fingerprint is also published on the signer's [ORCID record](https://orcid.org/0009-0000-9113-1687) and X account, so it can be cross-checked outside GitHub.
@@ -56,6 +60,7 @@ Colons, spaces and letter case do not matter; every character must match.
 
 - **Signature is VALID, signed by Mohammed Tahri** — reason *I am the author of this document*
 - **Signature is VALID, signed by MT24Learning** — reason *Issued and certified by MT24Learning*
+- **Signature is VALID, signed by MT24 Elenkosmos** — reason *Issued and certified by MT24 Elenkosmos*
 
 together with *The document has not been modified since this signature was applied.* Signatures also carry an RFC 3161 timestamp.
 
@@ -78,6 +83,7 @@ Mohammed Tahri — Independent Researcher · Philosophy of Science & Metascience
 - ORCID: [0009-0000-9113-1687](https://orcid.org/0009-0000-9113-1687)
 - Email (signing): medtahri24@outlook.com
 - MT24Learning: mt24learning.support@gmail.com · [github.com/MT24Learning](https://github.com/MT24Learning)
+- MT24 Elenkosmos: mt24learning.support@gmail.com · [mt24elenkosmos.github.io](https://mt24elenkosmos.github.io/)
 - X: [@MohammedTahri24](https://x.com/MohammedTahri24) · LinkedIn: [mohammed-tahri24](https://www.linkedin.com/in/mohammed-tahri24)
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-26*
