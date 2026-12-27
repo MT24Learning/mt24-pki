@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.jpg" width="100%" alt="MT24 PKI: one root, three signatures. A globe whose ridges are a fingerprint, written with the SHA-256 fingerprint of the MT24 Root CA">
+</p>
+
 # MT24 PKI — Digital Signature Verification
 
 This repository lets anyone check that a PDF signed by **Mohammed Tahri**, **MT24Learning** or **MT24 Elenkosmos** is authentic and has not been changed since it was signed.
